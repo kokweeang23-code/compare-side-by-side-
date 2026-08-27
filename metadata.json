@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Version Comparator",
+  "description": "Side-by-side comparison interface for TradingView app versions (Old vs New Pro).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
